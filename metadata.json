@@ -1,0 +1,6 @@
+{
+  "name": "BlockExchange Crypto Platform",
+  "description": "A modern cryptocurrency trading platform featuring live binary options trading, interactive candlestick charts with locked technical analysis patterns for registered users, wallet management, sub-agent invitation network, and an enterprise admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
